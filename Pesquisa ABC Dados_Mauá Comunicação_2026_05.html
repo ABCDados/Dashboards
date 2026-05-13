@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avaliação da Comunicação – Mauá/SP</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Literata:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f0f2f7;--surface:#fff;--border:#e2e7f0;
+  --primary:#16213e;--red:#c0392b;--blue:#1a6fb5;
+  --green:#1a7a4a;--orange:#c06a12;--purple:#6c3bbf;
+  --teal:#0d7377;--gray:#8494b0;--text:#16213e;--text2:#5a6a88;
+  --radius:12px;--shadow:0 2px 12px rgba(22,33,62,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Sora',sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+
+.header{background:var(--primary);color:#fff;padding:16px 32px;position:sticky;top:0;z-index:300;box-shadow:0 2px 16px rgba(0,0,0,.2)}
+.header h1{font-family:'Literata',serif;font-size:17px;font-weight:700;color:#fff}
+.header p{font-size:10.5px;opacity:.85;margin-top:4px;line-height:1.5;color:#fff}
+
+.main{max-width:1400px;margin:0 auto;padding:20px 32px 48px}
+
+.section-head{margin:28px 0 14px}
+.section-head h2{font-family:'Literata',serif;font-size:15px;font-weight:700;color:var(--primary)}
+.section-head p{font-size:11.5px;color:var(--text2);margin-top:2px}
+.divider{height:2px;background:linear-gradient(90deg,var(--primary) 0%,transparent 100%);margin-bottom:16px;border-radius:2px}
+
+.grid{display:grid;gap:14px}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(460px,1fr))}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.grid-1{grid-template-columns:1fr}
+
+.card{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 22px;border:1px solid var(--border)}
+.card-tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--text2);margin-bottom:3px}
+.card-q{font-size:12.5px;font-weight:600;color:var(--text);line-height:1.4;margin-bottom:16px}
+.card-n{font-size:9.5px;color:var(--gray);margin-top:10px;text-align:right;font-style:italic}
+
+.bar-list{display:flex;flex-direction:column;gap:8px}
+.bar-row{display:flex;flex-direction:column;gap:3px}
+.bar-label{display:flex;justify-content:space-between;align-items:baseline}
+.bar-text{font-size:11.5px;color:var(--text);line-height:1.3;flex:1;padding-right:10px}
+.bar-pct{font-size:12.5px;font-weight:700;color:var(--text);min-width:38px;text-align:right}
+.bar-track{height:8px;background:#edf0f7;border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px}
+
+.kpi-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:13px 16px;flex:1;min-width:115px;box-shadow:var(--shadow)}
+.kpi-val{font-size:26px;font-weight:700;line-height:1;margin-bottom:4px}
+.kpi-lbl{font-size:10.5px;color:var(--text2);line-height:1.35}
+
+@media(max-width:768px){
+  .header{padding:12px 16px}
+  .main{padding:14px 14px 40px}
+  .grid-2{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .kpi{min-width:100px}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>Avaliação da Comunicação – Mauá/SP</h1>
+    <p>Abrangência: Moradores da cidade de Mauá/SP &nbsp;·&nbsp; Período: 09 a 11 de maio de 2026 &nbsp;·&nbsp; Entrevistados: 600 moradores da cidade de Mauá/SP<br>Método: Pesquisa quantitativa com entrevistas pessoais aplicadas a partir de questionário estruturado e com sorteio aleatório dos entrevistados.</p>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- KPIs destaque -->
+  <div class="kpi-row" style="margin-top:20px">
+    <div class="kpi"><div class="kpi-val" style="color:var(--green)">64%</div><div class="kpi-lbl">Satisfação com a cidade<br>(Muito + Satisfeito)</div></div>
+    <div class="kpi"><div class="kpi-val" style="color:var(--blue)">22%</div><div class="kpi-lbl">Avalia comunicação<br>da Prefeitura como Boa/Ótima</div></div>
+    <div class="kpi"><div class="kpi-val" style="color:var(--orange)">71%</div><div class="kpi-lbl">Confia pouco ou<br>não confia na Prefeitura</div></div>
+    <div class="kpi"><div class="kpi-val" style="color:var(--primary)">47%</div><div class="kpi-lbl">Aprova o governo<br>do Prefeito Marcelo</div></div>
+    <div class="kpi"><div class="kpi-val" style="color:var(--red)">80%</div><div class="kpi-lbl">Prefere vídeos e<br>reportagens completas</div></div>
+  </div>
+
+  <!-- BLOCO 1 -->
+  <div class="section-head"><h2>Bloco 1 — Satisfação com a Cidade</h2><p>Como o morador se sente por viver em Mauá</p></div>
+  <div class="divider"></div>
+  <div class="grid grid-1">
+    <div class="card" id="card-P1"></div>
+  </div>
+
+  <!-- BLOCO 2 -->
+  <div class="section-head" style="margin-top:28px"><h2>Bloco 2 — Hábitos de Informação</h2><p>Meios, frequência, horários, dispositivos e locais de consumo de informação</p></div>
+  <div class="divider"></div>
+  <div class="grid grid-2">
+    <div class="card" id="card-P2"></div>
+    <div class="card" id="card-P3"></div>
+  </div>
+  <div class="grid grid-3" style="margin-top:14px">
+    <div class="card" id="card-P31"></div>
+    <div class="card" id="card-P32"></div>
+    <div class="card" id="card-P33"></div>
+  </div>
+  <div class="grid grid-1" style="margin-top:14px">
+    <div class="card" id="card-P34"></div>
+  </div>
+  <div class="grid grid-1" style="margin-top:14px">
+    <div class="card" id="card-P4"></div>
+  </div>
+
+  <!-- BLOCO 3 -->
+  <div class="section-head" style="margin-top:28px"><h2>Bloco 3 — Comunicação da Prefeitura</h2><p>Percepção, avaliação e confiança na comunicação municipal</p></div>
+  <div class="divider"></div>
+  <div class="grid grid-2">
+    <div class="card" id="card-P7"></div>
+    <div class="card" id="card-P71"></div>
+  </div>
+  <div class="grid grid-1" style="margin-top:14px">
+    <div class="card" id="card-P72"></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:14px">
+    <div class="card" id="card-P8"></div>
+    <div class="card" id="card-P9"></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:14px">
+    <div class="card" id="card-P10"></div>
+    <div class="card" id="card-P101"></div>
+  </div>
+
+  <!-- BLOCO 4 -->
+  <div class="section-head" style="margin-top:28px"><h2>Bloco 4 — Prioridades e Formatos</h2><p>Áreas prioritárias para comunicação e formatos preferidos pelo cidadão</p></div>
+  <div class="divider"></div>
+  <div class="grid grid-2">
+    <div class="card" id="card-P11"></div>
+    <div class="card" id="card-P13"></div>
+  </div>
+
+  <!-- BLOCO 5 -->
+  <div class="section-head" style="margin-top:28px"><h2>Bloco 5 — Avaliação Política</h2><p>Avaliação dos governos municipal, estadual e federal</p></div>
+  <div class="divider"></div>
+  <div class="grid grid-2">
+    <div class="card" id="card-P14"></div>
+    <div class="card" id="card-P15"></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:14px">
+    <div class="card" id="card-P16"></div>
+    <div class="card" id="card-P17"></div>
+  </div>
+  <div class="grid grid-1" style="margin-top:14px">
+    <div class="card" id="card-P18"></div>
+  </div>
+
+</div>
+
+<script>
+const QUESTIONS = {
+  P1:{
+    tag:'P1',
+    q:'Como o(a) sr(a) se sente por morar na cidade de Mauá?',
+    items:[
+      {label:'Muito satisfeito',val:9,color:'#1a7a4a'},
+      {label:'Satisfeito',val:55,color:'#1a6fb5'},
+      {label:'Pouco satisfeito',val:27,color:'#c06a12'},
+      {label:'Nada satisfeito',val:9,color:'#c0392b'},
+      {label:'Não sabe',val:1,color:'#8494b0'},
+    ]
+  },
+  P2:{
+    tag:'P2',
+    q:'Quais meios de informação costuma utilizar para se informar de modo geral? (múltipla)',
+    items:[
+      {label:'Instagram',val:26,color:'#6c3bbf'},
+      {label:'TV',val:18,color:'#1a6fb5'},
+      {label:'Facebook',val:16,color:'#1a6fb5'},
+      {label:'WhatsApp',val:10,color:'#1a7a4a'},
+      {label:'Sites de notícia',val:10,color:'#0d7377'},
+      {label:'Youtube',val:9,color:'#c0392b'},
+      {label:'TikTok',val:4,color:'#6c3bbf'},
+      {label:'Rádio',val:4,color:'#c06a12'},
+      {label:'Jornais impressos',val:2,color:'#8494b0'},
+      {label:'Não se informa',val:2,color:'#8494b0'},
+      {label:'Twitter/X',val:1,color:'#8494b0'},
+    ]
+  },
+  P3:{
+    tag:'P3',
+    q:'Com que frequência costuma se informar sobre o que acontece na cidade de Mauá?',
+    items:[
+      {label:'Às vezes se informa',val:46,color:'#1a6fb5'},
+      {label:'Sempre se informa',val:35,color:'#1a7a4a'},
+      {label:'Não se informa',val:20,color:'#c0392b'},
+      {label:'Não respondeu',val:0,color:'#8494b0'},
+    ]
+  },
+  P31:{
+    tag:'P3.1',
+    q:'Em média, quantas horas por dia costuma se informar?',
+    items:[
+      {label:'Menos de 1 hora',val:58,color:'#1a6fb5'},
+      {label:'De 1 a 2 horas',val:30,color:'#1a7a4a'},
+      {label:'De 2 a 4 horas',val:8,color:'#c06a12'},
+      {label:'Mais de 4 horas',val:4,color:'#c0392b'},
+      {label:'Não sabe',val:0,color:'#8494b0'},
+    ]
+  },
+  P32:{
+    tag:'P3.2',
+    q:'Em quais períodos do dia costuma se informar? (múltipla)',
+    items:[
+      {label:'Noite',val:41,color:'#16213e'},
+      {label:'Manhã',val:29,color:'#c06a12'},
+      {label:'Tarde',val:26,color:'#1a6fb5'},
+      {label:'Madrugada',val:5,color:'#6c3bbf'},
+    ]
+  },
+  P33:{
+    tag:'P3.3',
+    q:'Onde costuma se informar com mais frequência?',
+    items:[
+      {label:'Em casa',val:66,color:'#1a7a4a'},
+      {label:'No trabalho',val:17,color:'#1a6fb5'},
+      {label:'Em deslocamentos na rua',val:9,color:'#c06a12'},
+      {label:'No transporte',val:7,color:'#6c3bbf'},
+      {label:'Outro',val:1,color:'#8494b0'},
+    ]
+  },
+  P34:{
+    tag:'P3.4',
+    q:'Qual dispositivo mais utiliza para se informar?',
+    items:[
+      {label:'Celular',val:83,color:'#1a6fb5'},
+      {label:'Televisão',val:13,color:'#c06a12'},
+      {label:'Computador',val:2,color:'#8494b0'},
+      {label:'Rádio',val:2,color:'#c06a12'},
+      {label:'Outro',val:0,color:'#8494b0'},
+    ]
+  },
+  P4:{
+    tag:'P4',
+    q:'Quais meios de informação costuma utilizar para se informar sobre o que acontece na cidade de Mauá? (múltipla)',
+    items:[
+      {label:'Instagram',val:37,color:'#6c3bbf'},
+      {label:'Facebook',val:22,color:'#1a6fb5'},
+      {label:'Site de internet',val:13,color:'#0d7377'},
+      {label:'TV',val:12,color:'#c06a12'},
+      {label:'Jornal impresso',val:4,color:'#8494b0'},
+      {label:'TikTok',val:3,color:'#6c3bbf'},
+      {label:'WhatsApp',val:7,color:'#1a7a4a'},
+      {label:'Outro meio',val:2,color:'#8494b0'},
+      {label:'Revistas',val:1,color:'#8494b0'},
+    ]
+  },
+  P7:{
+    tag:'P7',
+    q:'Sobre o que a Prefeitura de Mauá vem fazendo na cidade, o(a) sr(a) diria que:',
+    items:[
+      {label:'Às vezes fica sabendo',val:47,color:'#1a6fb5'},
+      {label:'Raramente fica sabendo',val:26,color:'#c06a12'},
+      {label:'Sempre fica sabendo',val:16,color:'#1a7a4a'},
+      {label:'Nunca fica sabendo',val:11,color:'#c0392b'},
+      {label:'Não sabe',val:0,color:'#8494b0'},
+    ]
+  },
+  P71:{
+    tag:'P7.1',
+    q:'Quando vê uma informação da Prefeitura de Mauá, o(a) sr(a):',
+    items:[
+      {label:'Presta alguma atenção',val:45,color:'#1a6fb5'},
+      {label:'Quase não presta atenção',val:40,color:'#c06a12'},
+      {label:'Ignora',val:15,color:'#c0392b'},
+      {label:'Presta muita atenção',val:0,color:'#1a7a4a'},
+    ]
+  },
+  P72:{
+    tag:'P7.2',
+    q:'Por que acha que não fica sabendo das ações da Prefeitura? (múltipla)',
+    items:[
+      {label:'Falta divulgação',val:36,color:'#c0392b'},
+      {label:'Não se interessa',val:19,color:'#c06a12'},
+      {label:'Não confia',val:15,color:'#6c3bbf'},
+      {label:'Não usa os canais',val:15,color:'#8494b0'},
+      {label:'Informação confusa',val:8,color:'#0d7377'},
+      {label:'Outro',val:7,color:'#8494b0'},
+    ]
+  },
+  P8:{
+    tag:'P8',
+    q:'Como avalia a forma como a Prefeitura de Mauá se comunica com a população?',
+    items:[
+      {label:'Regular',val:43,color:'#c06a12'},
+      {label:'Péssima',val:20,color:'#c0392b'},
+      {label:'Boa',val:17,color:'#1a6fb5'},
+      {label:'Ruim',val:11,color:'#c0392b'},
+      {label:'Ótima',val:5,color:'#1a7a4a'},
+      {label:'Não sabe',val:4,color:'#8494b0'},
+    ]
+  },
+  P9:{
+    tag:'P9',
+    q:'O(a) sr(a) confia nas informações divulgadas pela Prefeitura de Mauá?',
+    items:[
+      {label:'Confia pouco',val:54,color:'#c06a12'},
+      {label:'Não confia',val:29,color:'#c0392b'},
+      {label:'Confia muito',val:17,color:'#1a7a4a'},
+    ]
+  },
+  P10:{
+    tag:'P10',
+    q:'A comunicação da Prefeitura ajuda a população a entender as ações do governo municipal?',
+    items:[
+      {label:'Ajuda pouco',val:48,color:'#c06a12'},
+      {label:'Não ajuda',val:25,color:'#c0392b'},
+      {label:'Ajuda muito',val:24,color:'#1a7a4a'},
+      {label:'Não sabe',val:3,color:'#8494b0'},
+    ]
+  },
+  P101:{
+    tag:'P10.1',
+    q:'Em quais meios mais confia para se informar? (múltipla)',
+    items:[
+      {label:'TV',val:25,color:'#c06a12'},
+      {label:'Amigos/família',val:20,color:'#1a7a4a'},
+      {label:'Redes sociais',val:17,color:'#6c3bbf'},
+      {label:'Prefeitura',val:11,color:'#1a6fb5'},
+      {label:'WhatsApp',val:11,color:'#1a7a4a'},
+      {label:'Nenhum',val:5,color:'#8494b0'},
+      {label:'Rádio',val:7,color:'#c06a12'},
+      {label:'Sites de notícia',val:4,color:'#0d7377'},
+      {label:'Não sabe',val:1,color:'#8494b0'},
+    ]
+  },
+  P11:{
+    tag:'P11',
+    q:'Quais áreas são mais importantes para receber informação da Prefeitura? (múltipla)',
+    items:[
+      {label:'Saúde',val:23,color:'#c0392b'},
+      {label:'Educação',val:21,color:'#1a6fb5'},
+      {label:'Segurança',val:15,color:'#16213e'},
+      {label:'Manutenção da Cidade',val:14,color:'#c06a12'},
+      {label:'Obras',val:9,color:'#8494b0'},
+      {label:'Esporte',val:6,color:'#1a7a4a'},
+      {label:'Lazer',val:6,color:'#6c3bbf'},
+      {label:'Programação Cultural',val:6,color:'#0d7377'},
+      {label:'Nenhuma',val:1,color:'#8494b0'},
+    ]
+  },
+  P13:{
+    tag:'P13',
+    q:'Qual formato de informação chama mais sua atenção? (múltipla)',
+    items:[
+      {label:'Vídeos curtos',val:24,color:'#6c3bbf'},
+      {label:'Reportagens completas',val:21,color:'#1a6fb5'},
+      {label:'Vídeos com pessoas explicando',val:19,color:'#c06a12'},
+      {label:'Depoimentos reais',val:15,color:'#1a7a4a'},
+      {label:'Imagens / cards',val:9,color:'#0d7377'},
+      {label:'Texto curto',val:6,color:'#8494b0'},
+      {label:'Áudios',val:5,color:'#c06a12'},
+      {label:'Nenhuma',val:2,color:'#8494b0'},
+    ]
+  },
+  P14:{
+    tag:'P14',
+    q:'Como avalia o governo que o Prefeito Marcelo Oliveira está fazendo?',
+    items:[
+      {label:'Regular',val:38,color:'#c06a12'},
+      {label:'Bom',val:24,color:'#1a6fb5'},
+      {label:'Péssimo',val:19,color:'#c0392b'},
+      {label:'Ótimo',val:9,color:'#1a7a4a'},
+      {label:'Ruim',val:7,color:'#c0392b'},
+      {label:'Não sabe',val:4,color:'#8494b0'},
+    ]
+  },
+  P15:{
+    tag:'P15',
+    q:'Aprova ou desaprova a maneira como o Prefeito Marcelo Oliveira está governando?',
+    items:[
+      {label:'Aprova',val:47,color:'#1a7a4a'},
+      {label:'Desaprova',val:44,color:'#c0392b'},
+      {label:'Não sabe',val:10,color:'#8494b0'},
+    ]
+  },
+  P16:{
+    tag:'P16',
+    q:'Como avalia o governo que Tarcísio de Freitas está fazendo?',
+    items:[
+      {label:'Regular',val:35,color:'#c06a12'},
+      {label:'Bom',val:20,color:'#1a6fb5'},
+      {label:'Péssimo',val:17,color:'#c0392b'},
+      {label:'Não sabe',val:13,color:'#8494b0'},
+      {label:'Ruim',val:8,color:'#c0392b'},
+      {label:'Ótimo',val:6,color:'#1a7a4a'},
+    ]
+  },
+  P17:{
+    tag:'P17',
+    q:'Como avalia o governo que o presidente Lula está fazendo?',
+    items:[
+      {label:'Péssimo',val:31,color:'#c0392b'},
+      {label:'Regular',val:27,color:'#c06a12'},
+      {label:'Bom',val:21,color:'#1a6fb5'},
+      {label:'Ótimo',val:12,color:'#1a7a4a'},
+      {label:'Ruim',val:7,color:'#c0392b'},
+      {label:'Não sabe',val:2,color:'#8494b0'},
+    ]
+  },
+  P18:{
+    tag:'P18',
+    q:'Em quem votou para prefeito no segundo turno em 2024? (espontânea)',
+    items:[
+      {label:'Marcelo Oliveira',val:34,color:'#1a6fb5'},
+      {label:'Não lembra',val:25,color:'#8494b0'},
+      {label:'Átila Jacomussi',val:18,color:'#c06a12'},
+      {label:'Não votou',val:15,color:'#c0392b'},
+      {label:'Branco/nulo',val:8,color:'#8494b0'},
+      {label:'Outro',val:1,color:'#8494b0'},
+    ]
+  },
+};
+
+function buildCard(pid,data){
+  const el=document.getElementById('card-'+pid);
+  if(!el)return;
+  const maxVal=Math.max(...data.items.map(r=>r.val||0),1);
+  const rows=data.items.filter(r=>r.val>0).map(r=>`
+    <div class="bar-row">
+      <div class="bar-label">
+        <span class="bar-text">${r.label}</span>
+        <span class="bar-pct" style="color:${r.color}">${Math.round(r.val)}%</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${Math.round(r.val/maxVal*100)}%;background:${r.color}"></div></div>
+    </div>`).join('');
+  el.innerHTML=`
+    <div class="card-tag">${data.tag}</div>
+    <div class="card-q">${data.q}</div>
+    <div class="bar-list">${rows}</div>
+    <div class="card-n">n=600 · % do total</div>`;
+}
+
+Object.entries(QUESTIONS).forEach(([pid,data])=>buildCard(pid,data));
+</script>
+</body>
+</html>
